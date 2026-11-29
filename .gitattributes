@@ -1,1 +1,3 @@
 files/recording.rrd filter=lfs diff=lfs merge=lfs -text
+files/optimised.rrd filter=lfs diff=lfs merge=lfs -text
+*.rrd filter=lfs diff=lfs merge=lfs -text
